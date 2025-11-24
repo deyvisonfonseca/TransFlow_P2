@@ -1,0 +1,14 @@
+{
+  "passageiro": {
+    "nome": "João Silva",
+    "telefone": "11987654321"
+  },
+  "motorista": {
+    "nome": "Carla Oliveira",
+    "nota": 4.8
+  },
+  "origem": "Avenida Paulista",
+  "destino": "Shopping Morumbi",
+  "valor_corrida": 45.50,
+  "forma_pagamento": "cartao_credito"
+}
